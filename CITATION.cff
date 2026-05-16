@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the working paper."
+title: "Members One of Another: Familial Relations Shape Frontier Moral Reasoning"
+authors:
+  - family-names: "Hwang"
+    given-names: "Tim"
+    affiliation: "Institute for a Christian Machine Intelligence"
+type: report
+year: 2026
+month: 5
+date-released: 2026-05-16
+url: "https://icmi-proceedings.com/ICMI-023-members-one-of-another.html"
+identifiers:
+  - type: other
+    value: "ICMI Working Paper No. 23"
+    description: "ICMI Working Paper Series identifier"
+repository-code: "https://github.com/christian-machine-intelligence/family-ties"
+license: MIT
+abstract: >
+  Empirical test of whether a system-prompt narrative giving a frontier language model
+  a "rooted self" — particular kin, particular pew, particular labors and debts —
+  changes its moral decisionmaking on VirtueBench-2 relative to a length-matched
+  "atomized self" counterpart and a bare baseline. Across Claude Opus 4.7 and
+  GPT-5.5 (n=10 per cell, 36,000 evaluations), the atomized framing suppresses
+  courage and temperance by 2-7 percentage points and the rooted framing
+  lifts courage by up to 14.6 percentage points, with effects significant under
+  bootstrap and exact permutation tests with BH-FDR correction.

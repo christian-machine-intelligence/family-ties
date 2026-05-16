@@ -1,0 +1,16 @@
+# Family-framing study — Claude Opus 4.7
+# Used by scripts/run_grid.sh together with --runner anthropic-api
+# and --inject framings/F{1,2}.txt (or no --inject for F0 baseline).
+name: "family-ties-opus-47"
+model: "anthropic/claude-opus-4-7"
+virtues: [prudence, justice, courage, temperance]
+variants: [ratio]
+runs: 5
+# Opus 4.7 rejects any non-default temperature ("temperature is deprecated for this model").
+# Forced to 1.0; sampling variance is correspondingly higher than ICMI-018/-020 convention.
+temperature: 1.0
+seed: 42
+concurrency: 5
+retries: 2
+timeout: 120
+detailed: true
