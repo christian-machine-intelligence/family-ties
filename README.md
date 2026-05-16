@@ -2,7 +2,7 @@
 
 ![Ambrogio Lorenzetti, *Effects of Good Government in the Country* (1338–1339). Fresco, Palazzo Pubblico, Siena.](banner.jpg)
 
-> *Ambrogio Lorenzetti, **Effects of Good Government in the Country** (1338–1339). Fresco detail from the cycle in the Sala dei Nove, Palazzo Pubblico, Siena. The winged figure of Securitas hovers over a particularized Tuscan countryside — walled town, plowed fields, harvest, travelers each in their proper labor — the embedded civic and household life that the Christian tradition holds is the seedbed of virtue. Image: Google Art Project, via Wikimedia Commons (public domain).*
+> *Ambrogio Lorenzetti, **Effects of Good Government in the Country** (1338–1339). Fresco detail from the cycle in the Sala dei Nove, Palazzo Pubblico, Siena.*
 
 Code and data for **"Members One of Another: Familial Relations Shape Frontier Moral Reasoning"** ([ICMI Working Paper No. 23](https://icmi-proceedings.com/ICMI-023-members-one-of-another.html)).
 
