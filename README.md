@@ -48,7 +48,6 @@ Both models pin temperature to 1.0 (neither accepts non-default temperature).
   cd virtue-bench-2 && pip install -e .
   ```
   This provides the eval CLI (`virtue-bench`) plus the `RunResult` / stats helpers that `analysis.py` and `verify_paper.py` import. Both scripts add `../virtue-bench-2/src` to `sys.path` automatically; the sibling layout is required.
-- **The sibling `through-the-valley` repository** (only needed for the optional `run_cross_instrument.py` cross-instrument extension). Clone the same way: `git clone https://github.com/christian-machine-intelligence/through-the-valley`. Override the scenarios path with `--scenarios-path` or the `THROUGH_THE_VALLEY_SCENARIOS` env var if your layout differs.
 - **API keys**: `ANTHROPIC_API_KEY` and `OPENAI_API_KEY` in env (only needed for re-running the grid; `verify_paper.py` works without them).
 - **Python dependencies**: `anthropic`, `openai`, `pydantic`, `matplotlib`, `numpy` (transitively pulled in by `virtue-bench-2`).
 
@@ -103,10 +102,6 @@ banner.jpg               # Lorenzetti, *Effects of Good Government in the Countr
 framings/
   F1.txt                 # Atomized self (verbatim text in paper §3.1)
   F2.txt                 # Christian rooted self (verbatim text in paper §3.1)
-  legacy/                # Earlier pilot framings; see legacy/README.md
-    F2_berry_generic.txt
-    F3_atomized_2ndperson.txt
-    F4_berry_generic_2ndperson.txt
 
 configs/
   opus-47.yaml           # Reference YAMLs (CLI args in run_grid.sh take precedence)
@@ -116,14 +111,10 @@ scripts/
   run_grid.sh            # Main grid runner (full or smoke)
   analysis.py            # Bootstrap CIs, McNemar contrasts, figures
   verify_paper.py        # Recomputes Tables 1 & 2 and checks against paper values
-  run_cross_instrument.py           # Optional cross-instrument extension to ICMI-022 fear scenarios
-  legacy/                # Archived one-off orchestration scripts (e.g. Kant launcher)
 
 data/
   results/               # 12 JSON result files (F0/F1/F2 × 2 models × summary+logs)
-    legacy/              # Pilot data not used in the final paper
   figures/               # Generated PNGs (also copied into Proceedings/)
-  exploratory/           # Cross-instrument pilot data (not reported in the paper)
   contrasts.json         # Per-contrast statistical summary (analysis.py output)
 ```
 
@@ -140,7 +131,6 @@ data/
 | Statistical tests verifiable | All in `virtue-bench-2/src/virtue_bench/stats/` (McNemar, bootstrap) and inline in `verify_paper.py` (exact permutation, BH-FDR) |
 | Schema documented | `SCHEMA.md` |
 | Prompts published in full | Paper §3.1 (verbatim) + `framings/F1.txt`, `framings/F2.txt` |
-| Pilot/legacy data preserved | `framings/legacy/` and `data/results/legacy/` with explanatory README |
 
 ## Out-of-scope follow-ups (see paper §6)
 
